@@ -1,0 +1,16 @@
+{
+  "name": "discord-lyrics-selfbot-status",
+  "version": "1.0.0",
+  "description": "A modern, real-time Discord selfbot daemon that automatically synchronizes your custom status line-by-line with playing media lyrics using Windows SMTC and LRCLIB.",
+  "license": "ISC",
+  "author": "88JC",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@coooookies/windows-smtc-monitor": "^1.0.12",
+    "dotenv": "^17.4.2"
+  }
+}
